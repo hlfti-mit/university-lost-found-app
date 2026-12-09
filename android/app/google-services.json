@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "868606879947",
+    "project_id": "university-lost-found-app",
+    "storage_bucket": "university-lost-found-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:868606879947:android:870dbc79682a832e53134e",
+        "android_client_info": {
+          "package_name": "com.hlftom.lost_found_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "868606879947-fcbennv9m3daj2803v0kjm10jtk3hroc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0zZwKPcPo18vBAilljIIDPDn_raOjQEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "868606879947-fcbennv9m3daj2803v0kjm10jtk3hroc.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "868606879947-1u29t59u4o1146t06mcrv2taip473lna.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.lostFoundApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:868606879947:android:cecb6e5b44c306fd53134e",
+        "android_client_info": {
+          "package_name": "com.hlftom.lost_found_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "868606879947-priiui5sjls9sidpe34i92n60st2h5f2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.hlftom.lost_found_app",
+            "certificate_hash": "fac3affac91117c40c8e3f5cbb918edeb4d85749"
+          }
+        },
+        {
+          "client_id": "868606879947-fcbennv9m3daj2803v0kjm10jtk3hroc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0zZwKPcPo18vBAilljIIDPDn_raOjQEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "868606879947-fcbennv9m3daj2803v0kjm10jtk3hroc.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "868606879947-1u29t59u4o1146t06mcrv2taip473lna.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.lostFoundApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
